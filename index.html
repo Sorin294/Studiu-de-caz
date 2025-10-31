@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studiu de caz: Utilizarea aplicațiilor de lucru în echipă - GIT & GitHub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">GIT</div>
+      <div class="title">
+        <h1>Studiu de caz: Importanța utilizării aplicațiilor de lucru în echipă GIT / GITHUB</h1>
+        <p>Colaborare, versionare și bune practici pentru proiecte comune</p>
+      </div>
+    </div>
+
+    <div class="header-accent" aria-hidden="true"></div>
+
+    <div class="content">
+      <div class="main">
+        <section class="section">
+          <h2>Introducere</h2>
+          <p>În prezent, lucrul în echipă este o componentă esențială a dezvoltării software. Git și GitHub oferă
+          posibilitatea de a gestiona versiunile codului, de a colabora eficient și de a urmări modificările în timp real.</p>
+        </section>
+
+        <section class="section" style="margin-top:16px">
+          <h2>Avantajele utilizării Git și GitHub</h2>
+          <ul>
+              <li>Versionarea codului sursă și salvarea istoricului modificărilor</li>
+              <li>Colaborarea simultană între mai mulți membri ai echipei</li>
+              <li>Posibilitatea de a reveni la versiuni anterioare</li>
+              <li>Integrarea ușoară cu instrumente moderne (CI/CD, GitHub Actions, Copilot etc.)</li>
+              <li>Transparență și control al codului comun</li>
+          </ul>
+        </section>
+
+        <section class="section" style="margin-top:16px">
+          <h2>Fluxul de lucru tipic într-un proiect colaborativ</h2>
+          <ol>
+              <li>Crearea unui repository Git local</li>
+              <li>Adăugarea fișierelor și efectuarea primului commit <span class="kbd">git commit -m "init"</span></li>
+              <li>Conectarea la un repository remote (GitHub)</li>
+              <li>Publicarea codului (push)</li>
+              <li>Colaborarea prin Pull Requests și Issues</li>
+          </ol>
+        </section>
+
+        <section class="section" style="margin-top:16px">
+          <h2>Concluzie</h2>
+          <p>Utilizarea Git și GitHub este esențială în mediul profesional modern, oferind un mediu controlat, sigur și eficient pentru dezvoltarea proiectelor în echipă.</p>
+        </section>
+      </div>
+
+      <aside class="sidebar">
+        <section class="section">
+          <h2>Resurse & Comenzi rapide</h2>
+          <p style="color:var(--muted)">Comenzi utile pentru început:</p>
+          <p><span class="kbd">git init</span> - inițializează repo local</p>
+          <p><span class="kbd">git add .</span> &nbsp; <span class="kbd">git commit -m "mesaj"</span></p>
+          <p><span class="kbd">git remote add origin &lt;URL&gt;</span></p>
+          <p><span class="kbd">git push -u origin main</span></p>
+
+          <a class="btn" href="https://github.com" target="_blank" rel="noopener">Accesează GitHub</a>
+        </section>
+
+        <section class="section" style="margin-top:12px">
+          <h2>Autor</h2>
+          <p class="muted" style="color:var(--muted)">Realizat de: [Sinigur Sorin]</p>
+          <p style="color:var(--muted); font-size:0.95rem; margin-top:6px">Puteți adăuga colaboratori din Settings → Collaborators pe GitHub.</p>
+        </section>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© <span id="year"></span> Studiu de caz — GIT &amp; GitHub</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
